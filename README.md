@@ -29,7 +29,10 @@ We also checked other factors (day of week, month, region, airport, weather) to 
 
 ## My Contributions
 - Cleaned and prepared the October–December 2025 BTS monthly flight files for the team analysis
-- Presented the "how you'll know it works" and "the ask" sections in the live presentation
+- Built and refined several of the key charts, including late rate by departure hour, missed connections by layover length and hub, model risk deciles, and airport-by-month disruption heatmaps
+- Wrote the slide-by-slide storyline and helped connect each recommendation to its supporting analysis and the judging criteria
+- Integrated the team's work into the final presentation and speaker script, revised both across several versions, and presented the "how you'll know it works" and "the ask" sections
+- Found the BLS wage data used to estimate the cost of travelers' lost time and created an interactive trip-planner prototype in Claude to show how the booking rules could work in practice
 
 ## Tools
 Python (pandas, NumPy, Matplotlib), Jupyter Notebook
