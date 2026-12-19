@@ -41,4 +41,4 @@ Python (pandas, NumPy, Matplotlib), Jupyter Notebook
 Python 3 with pandas, NumPy and Matplotlib is required. Place the 12 monthly BTS files in `data/`, then run the notebook from top to bottom.
 
 ## Team
-Team A10, Questrom Chart Champ Datathon
+Team A10: Shihan (Sienna) Huang, Jingyu Zhang, Chenxi Wu, Tobey Fung
